@@ -1,0 +1,440 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: #0a0a14;
+  color: #e8e8f0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.three-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+/* Navigation */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 1rem 2rem;
+  background: rgba(10, 10, 20, 0.75);
+  backdrop-filter: blur(12px);
+  z-index: 10;
+}
+
+nav strong {
+  color: #00e5ff;
+  font-size: 1.2rem;
+  white-space: nowrap;
+}
+
+nav div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+nav a {
+  color: #e8e8f0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #00e5ff;
+}
+
+/* Hero Section */
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 100px 25px 50px;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+}
+
+header span {
+  color: #7c5cff;
+}
+
+header p {
+  font-size: 1.15rem;
+  color: #c5c5d5;
+}
+
+.btn {
+  background: #7c5cff;
+  color: #fff;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #00e5ff;
+  color: #0a0a14;
+  transform: translateY(-4px);
+}
+
+/* General Sections */
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+}
+
+section h2 {
+  margin-bottom: 1.5rem;
+  color: #00e5ff;
+  font-size: 2rem;
+}
+
+section > p {
+  margin-bottom: 1.5rem;
+  color: #c5c5d5;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Cards */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
+  border-radius: 12px;
+  transition: transform 0.3s ease, border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #7c5cff;
+  box-shadow: 0 8px 25px rgba(124, 92, 255, 0.15);
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.card p {
+  margin-bottom: 10px;
+  color: #c5c5d5;
+}
+
+/* Tags */
+.tags {
+  margin: 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tags span {
+  background: #7c5cff33;
+  border: 1px solid #7c5cff55;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: #e8e8f0;
+}
+
+/* General Links */
+.links a {
+  color: #00e5ff;
+  margin-right: 1rem;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #12121f;
+  color: #fff;
+  font-family: inherit;
+}
+
+button {
+  background: #7c5cff;
+  color: #fff;
+  border: 0;
+  padding: 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Connect & Coding Profiles */
+#connect {
+  text-align: center;
+}
+
+#connect .links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+#connect .links a {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid #00e5ff;
+  border-radius: 25px;
+  color: #00e5ff;
+  text-decoration: none;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+#connect .links a:hover {
+  background: #00e5ff;
+  color: #0a0a14;
+  transform: translateY(-5px);
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(10, 10, 20, 0.7);
+  position: relative;
+  z-index: 1;
+}
+
+.site-footer h3 {
+  color: #00e5ff;
+  margin-bottom: 12px;
+}
+
+.site-footer p {
+  margin: 10px 0;
+  color: #c5c5d5;
+}
+
+.site-footer .links {
+  margin: 20px 0;
+}
+
+.site-footer .links a {
+  color: #00e5ff;
+  text-decoration: none;
+  margin: 0 12px;
+  transition: color 0.3s ease;
+}
+
+.site-footer .links a:hover {
+  color: #7c5cff;
+}
+
+.site-footer .copyright {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* Layering */
+nav,
+header,
+section {
+  position: relative;
+  z-index: 1;
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  header {
+    align-items: flex-start;
+    text-align: left;
+    padding-left: 8vw;
+  }
+
+  section {
+    margin-left: 6vw;
+    margin-right: auto;
+    max-width: 52vw;
+  }
+}
+
+/* Tablet and Mobile */
+@media (max-width: 900px) {
+  nav {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  nav div {
+    gap: 12px;
+  }
+
+  section {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  nav a {
+    font-size: 0.8rem;
+  }
+
+  header h1 {
+    font-size: 2.3rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 4rem 1rem;
+  }
+
+  section h2 {
+    font-size: 1.7rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+/* Contact Section */
+#contact.contact-section {
+  width: 88%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  scroll-margin-top: 100px;
+  text-align: center;
+}
+
+.contact-intro {
+  color: #c5c5d5;
+  margin-bottom: 30px;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 25px;
+  text-align: left;
+}
+
+.contact-info,
+.contact-form-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.contact-info h3,
+.contact-form-card h3 {
+  color: #00e5ff;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  color: #c5c5d5;
+  margin-bottom: 25px;
+}
+
+.contact-info a {
+  display: block;
+  color: #00e5ff;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+.contact-info a:hover {
+  color: #7c5cff;
+}
+
+.contact-form-card form {
+  max-width: 100%;
+}
+
+.contact-form-card input,
+.contact-form-card textarea {
+  width: 100%;
+  padding: 14px;
+  background: #12121f;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.contact-form-card textarea {
+  resize: vertical;
+}
+
+.contact-form-card button {
+  width: 100%;
+  padding: 14px;
+  background: #7c5cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form-card button:hover {
+  background: #00e5ff;
+  color: #0a0a14;
+}
+
+@media (max-width: 700px) {
+  #contact.contact-section {
+    width: 100%;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+}
+
