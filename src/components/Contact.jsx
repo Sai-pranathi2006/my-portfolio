@@ -9,12 +9,16 @@ export default function Contact() {
       <div className="card">
         <h3>Get in Touch</h3>
 
+<<<<<<< HEAD
         <p>
           Email:{" "}
           <a href="mailto:nichhanametlasaipranathi@gmail.com">
             nichhanametlasaipranathi@gmail.com
           </a>
         </p>
+=======
+        <p>Email: </p>
+>>>>>>> f822834d373a2f45451c0a649518b8014d664cf7
 
         <p>
           GitHub:{" "}
