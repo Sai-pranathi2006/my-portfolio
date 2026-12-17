@@ -9,7 +9,7 @@ export default function Contact() {
       <div className="card">
         <h3>Get in Touch</h3>
 
-        <p>Email: nichhanametlasaipranathi@gmail.com</p>
+        <p>Email: </p>
 
         <p>
           GitHub: Sai-pranathi2006
