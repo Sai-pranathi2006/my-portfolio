@@ -438,3 +438,21 @@ section {
   }
 }
 
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.footer-nav a {
+  color: #c5c5d5;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #00e5ff;
+}

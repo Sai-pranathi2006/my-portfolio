@@ -9,10 +9,18 @@ export default function Contact() {
       <div className="card">
         <h3>Get in Touch</h3>
 
-        <p>Email: sai.pranathi@example.com</p>
+        <p>
+          Email:{" "}
+          <a href="mailto:nichhanametlasaipranathi@gmail.com">
+            nichhanametlasaipranathi@gmail.com
+          </a>
+        </p>
 
         <p>
-          GitHub: Sai-pranathi2006
+          GitHub:{" "}
+          <a href="https://github.com/Sai-pranathi2006" target="_blank" rel="noreferrer">
+            Sai-pranathi2006
+          </a>
         </p>
 
         <form
@@ -21,27 +29,11 @@ export default function Contact() {
             alert("Thank you for contacting me!");
           }}
         >
-          <input
-            type="text"
-            placeholder="Your Name"
-            required
-          />
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="5" required />
 
-          <input
-            type="email"
-            placeholder="Your Email"
-            required
-          />
-
-          <textarea
-            placeholder="Your Message"
-            rows="5"
-            required
-          />
-
-          <button type="submit">
-            Send Message
-          </button>
+          <button type="submit">Send Message</button>
         </form>
       </div>
     </section>
